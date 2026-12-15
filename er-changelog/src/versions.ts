@@ -10,7 +10,8 @@ export const VERSIONS_AVAILABLE = [
     "AprilFools",
     "2.65beta",
     "2.65.4",
-    "2.65.5"
+    "2.65.5",
+    "2.65-final"
 ] as const
 
 

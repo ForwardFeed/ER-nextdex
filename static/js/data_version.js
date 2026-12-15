@@ -22,7 +22,8 @@ const allVersions = [
     "AprilFools",
     "2.65beta",
     "2.65.4",
-    "2.65.5"
+    "2.65.5",
+    "2.65-final"
 ]
 
 const defaultVersion = allVersions[allVersions.length - 1]
